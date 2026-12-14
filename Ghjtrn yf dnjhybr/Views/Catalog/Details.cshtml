@@ -1,0 +1,14 @@
+﻿@model Ghjtrn_yf_dnjhybr.Models.Product
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<div class="card" style="max-width:500px;">
+    <small style="color:#64748b;">@(Model.Category?.Name ?? "Без категории")</small>
+    <h2>@Model.Name</h2>
+    <p>Бренд: <strong>@Model.Brand</strong></p>
+    <p>Остаток на складе: <strong>@Model.Stock шт.</strong></p>
+    <div class="price">@Model.Price.ToString("N0") ₽</div>
+    <br />
+    <a asp-action="Index" class="btn-primary">Назад в каталог</a>
+</div>

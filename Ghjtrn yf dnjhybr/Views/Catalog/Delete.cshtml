@@ -1,0 +1,16 @@
+﻿@model Ghjtrn_yf_dnjhybr.Models.Product
+@{
+    ViewData["Title"] = "Удаление товара";
+}
+
+<div class="card" style="max-width:500px;">
+    <h2>Удалить товар?</h2>
+    <p style="margin:12px 0;">Вы уверены, что хотите удалить <strong>@Model.Name</strong>?</p>
+
+    <form asp-action="Delete" method="post" style="display:flex; gap:10px;">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn-primary" style="background:#dc2626;">Да, удалить</button>
+        <a asp-action="Index" class="btn-outline" style="color:#1e293b;">Отмена</a>
+    </form>
+</div>

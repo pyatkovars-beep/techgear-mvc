@@ -1,0 +1,22 @@
+﻿@model Ghjtrn_yf_dnjhybr.Models.Category
+@{
+    ViewData["Title"] = "Редактировать категорию";
+}
+
+<h2>Редактировать категорию</h2>
+
+<form asp-action="EditCategory" method="post" class="card" style="max-width:450px; margin-top:16px; gap:12px;">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Id" />
+
+    <div>
+        <label asp-for="Name"></label>
+        <input asp-for="Name" style="width:100%; padding:8px; margin-top:4px;" />
+        <span asp-validation-for="Name" style="color:#dc2626;"></span>
+    </div>
+
+    <div style="display:flex; gap:10px; margin-top:8px;">
+        <button type="submit" class="btn-primary">Сохранить изменения</button>
+        <a asp-action="Categories" class="btn-outline" style="color:#1e293b;">Назад</a>
+    </div>
+</form>

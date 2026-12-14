@@ -1,0 +1,47 @@
+﻿@{
+    ViewData["Title"] = "Вход";
+}
+
+<div class="card" style="max-width:450px; margin:0 auto;">
+    <h2>Вход в аккаунт</h2>
+
+    @if (ViewBag.Error != null)
+    {
+        <p style="color:#dc2626; margin:10px 0;">@ViewBag.Error</p>
+    }
+
+    <form asp-action="Login" method="post" style="display:flex; flex-direction:column; gap:12px; margin-top:12px;">
+        @Html.AntiForgeryToken()
+        <input type="hidden" name="returnUrl" value="@ViewBag.ReturnUrl" />
+
+        <div>
+            <label>Email</label>
+            <input type="email" name="email" value="@ViewBag.LastUserCookie" required style="width:100%; padding:8px; margin-top:4px;" />
+        </div>
+
+        <div>
+            <label>Пароль</label>
+            <input type="password" name="password" required style="width:100%; padding:8px; margin-top:4px;" />
+        </div>
+
+        <button type="submit" class="btn-primary">Войти</button>
+    </form>
+
+    <hr style="margin:20px 0;" />
+
+    <h3>Демонстрация Cookie</h3>
+    <p style="margin:8px 0; font-size:0.95rem;">
+        Значение <strong>CustomCookie</strong>: <code>@(ViewBag.CustomCookieValue ?? "не задано")</code>
+    </p>
+
+    <form asp-action="SetCookie" method="post" style="display:flex; gap:8px; margin-top:8px;">
+        @Html.AntiForgeryToken()
+        <input type="text" name="cookieValue" placeholder="Новое значение cookie" style="flex:1; padding:8px;" />
+        <button type="submit" class="btn-primary">Записать Cookie</button>
+    </form>
+
+    <form asp-action="DeleteCookie" method="post" style="margin-top:8px;">
+        @Html.AntiForgeryToken()
+        <button type="submit" class="btn-outline" style="color:#dc2626; border-color:#dc2626;">Удалить Cookie</button>
+    </form>
+</div>

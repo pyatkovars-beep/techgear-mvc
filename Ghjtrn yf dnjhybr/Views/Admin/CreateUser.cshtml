@@ -1,0 +1,37 @@
+﻿@{
+    ViewData["Title"] = "Добавить пользователя";
+}
+
+<h2>Добавить пользователя</h2>
+
+@if (ViewBag.Error != null)
+{
+    <p style="color:#dc2626; margin-top:10px;">@ViewBag.Error</p>
+}
+
+<form asp-action="CreateUser" method="post" class="card" style="max-width:450px; margin-top:16px; gap:12px;">
+    @Html.AntiForgeryToken()
+
+    <div>
+        <label>Email</label>
+        <input type="email" name="email" required style="width:100%; padding:8px; margin-top:4px;" />
+    </div>
+
+    <div>
+        <label>Пароль (захешируется автоматически)</label>
+        <input type="password" name="password" required style="width:100%; padding:8px; margin-top:4px;" />
+    </div>
+
+    <div>
+        <label>Роль</label>
+        <select name="role" style="width:100%; padding:8px; margin-top:4px;">
+            <option value="User">User</option>
+            <option value="Admin">Admin</option>
+        </select>
+    </div>
+
+    <div style="display:flex; gap:10px; margin-top:8px;">
+        <button type="submit" class="btn-primary">Создать</button>
+        <a asp-action="Users" class="btn-outline" style="color:#1e293b;">Назад</a>
+    </div>
+</form>

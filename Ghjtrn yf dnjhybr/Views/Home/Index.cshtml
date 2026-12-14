@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Главная";
+}
+
+<section class="hero-banner">
+    <h1>@ViewBag.BannerTitle</h1>
+    <p>@ViewBag.BannerSubtitle</p>
+    <a asp-controller="Catalog" asp-action="Index" class="btn-primary">Перейти в каталог</a>
+</section>
+
+<h2>Популярные категории</h2>
+<div class="products-grid">
+    @foreach (var cat in ViewBag.FeaturedCategories)
+    {
+        <div class="card">
+            <h3>@cat</h3>
+            <p>Актуальные модели в наличии</p>
+            <br />
+            <a asp-controller="Home" asp-action="Promo" asp-route-category="@cat" class="btn-primary">
+                Смотреть акцию (ViewBag)
+            </a>
+        </div>
+    }
+</div>

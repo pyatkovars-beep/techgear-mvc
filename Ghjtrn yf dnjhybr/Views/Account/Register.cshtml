@@ -1,0 +1,32 @@
+﻿@{
+    ViewData["Title"] = "Регистрация";
+}
+
+<div class="card" style="max-width:450px; margin:0 auto;">
+    <h2>Регистрация</h2>
+
+    @if (ViewBag.Error != null)
+    {
+        <p style="color:#dc2626; margin:10px 0;">@ViewBag.Error</p>
+    }
+
+    <form asp-action="Register" method="post" style="display:flex; flex-direction:column; gap:12px; margin-top:12px;">
+        @Html.AntiForgeryToken()
+
+        <div>
+            <label>Email</label>
+            <input type="email" name="email" required style="width:100%; padding:8px; margin-top:4px;" />
+        </div>
+
+        <div>
+            <label>Пароль</label>
+            <input type="password" name="password" required style="width:100%; padding:8px; margin-top:4px;" />
+        </div>
+
+        <button type="submit" class="btn-primary">Зарегистрироваться</button>
+    </form>
+
+    <p style="margin-top:14px;">
+        Уже есть аккаунт? <a asp-action="Login">Войти</a>
+    </p>
+</div>

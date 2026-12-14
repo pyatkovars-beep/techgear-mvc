@@ -1,0 +1,680 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\admin\\edituser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\admin\\edituser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\admin\\createuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\admin\\createuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\admin\\editcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\admin\\editcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\admin\\createcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\admin\\createcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\admin\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\admin\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\catalog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\catalog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\controllers\\catalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\controllers\\catalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\catalog\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\catalog\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\catalog\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\catalog\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\catalog\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\catalog\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\catalog\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\catalog\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Migrations\\20261214033814_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Ghjtrn yf dnjhybr\\Migrations\\20261214033814_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\home\\promo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\home\\promo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\ghjtrn yf dnjhybr\\ghjtrn yf dnjhybr\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{EA7C6099-0466-4980-948E-FF039CAA03AE}|Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr.csproj|solutionrelative:ghjtrn yf dnjhybr\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\EditUser.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Admin\\EditUser.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\EditUser.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Admin\\EditUser.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:38:22.348Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\CreateUser.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Admin\\CreateUser.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\CreateUser.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Admin\\CreateUser.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:37:57.67Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Admin\\Users.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwDIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:37:34.056Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\EditCategory.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Admin\\EditCategory.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\EditCategory.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Admin\\EditCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:36:40.81Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\CreateCategory.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Admin\\CreateCategory.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\CreateCategory.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Admin\\CreateCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:36:18.986Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Categories.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\Categories.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Admin\\Categories.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\Categories.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Admin\\Categories.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:35:57.242Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Admin\\EditProduct.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Admin\\EditProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:35:34.35Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\CreateProduct.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Admin\\CreateProduct.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\CreateProduct.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Admin\\CreateProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:35:11.331Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\Products.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Admin\\Products.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\Products.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Admin\\Products.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwC8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:34:49.237Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:34:22.265Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAAwA4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T04:33:29.867Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAwHwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T04:19:11.68Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Models\\CartItem.cs",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T04:18:25.98Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:00:28.9Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:00:05.689Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:59:14.362Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Catalog\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Catalog\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Catalog\\Delete.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Catalog\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T03:44:51.818Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Catalog\\Details.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Catalog\\Details.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Catalog\\Details.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Catalog\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T03:44:07.262Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Catalog\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Catalog\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Catalog\\Edit.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Catalog\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T03:43:14.838Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Catalog\\Index.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Catalog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Catalog\\Index.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Catalog\\Index.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T03:42:30.171Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CatalogController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Controllers\\CatalogController.cs",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Controllers\\CatalogController.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Controllers\\CatalogController.cs",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Controllers\\CatalogController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:40:58.458Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:19:55.799Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Catalog\\Create.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Catalog\\Create.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Catalog\\Create.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Catalog\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T03:42:52.669Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T03:20:03.149Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T04:01:32.992Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20261214033814_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Migrations\\20261214033814_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Migrations\\20261214033814_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Migrations\\20261214033814_InitialCreate.cs",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Migrations\\20261214033814_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:38:14.333Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Program.cs",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Program.cs",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:32:02.596Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\appsettings.json",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\appsettings.json",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\appsettings.json",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-14T03:30:39.684Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:29:55.268Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Models\\User.cs",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:29:33.37Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Models\\Product.cs",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:29:13.521Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Models\\Category.cs",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:28:26.07Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Promo.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Home\\Promo.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Home\\Promo.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Home\\Promo.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Home\\Promo.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T03:25:41.191Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T03:22:42.672Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T03:22:06.575Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Ghjtrn yf dnjhybr\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Ghjtrn yf dnjhybr\\Ghjtrn yf dnjhybr\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Ghjtrn yf dnjhybr\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwJsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-14T03:20:42.972Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

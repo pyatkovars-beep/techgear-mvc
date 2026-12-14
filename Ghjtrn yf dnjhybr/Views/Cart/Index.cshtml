@@ -1,0 +1,70 @@
+﻿@model List<Ghjtrn_yf_dnjhybr.Models.CartItem>
+@{
+    ViewData["Title"] = "Корзина";
+}
+
+<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+    <h2>Корзина товаров (@(ViewBag.TotalCount ?? 0) шт.)</h2>
+    <a asp-controller="Catalog" asp-action="Index" class="btn-outline" style="color:#1e293b;">← Продолжить покупки</a>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="card">
+        <p>Корзина пока пуста. Перейдите в каталог и добавьте нужные товары.</p>
+    </div>
+}
+else
+{
+    <div class="card" style="gap:16px;">
+        @foreach (var item in Model)
+        {
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; border-bottom:1px solid #e2e8f0; padding-bottom:12px;">
+                <div>
+                    <small style="color:#64748b;">@item.Brand</small>
+                    <h3>@item.ProductName</h3>
+                    <p>Цена за шт.: <strong>@item.Price.ToString("N0") ₽</strong></p>
+                </div>
+
+                <div style="display:flex; align-items:center; gap:8px;">
+                    <form asp-action="ChangeQuantity" method="post" style="display:inline;">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="productId" value="@item.ProductId" />
+                        <input type="hidden" name="delta" value="-1" />
+                        <button type="submit" class="btn-outline" style="color:#1e293b; padding:4px 10px;">-</button>
+                    </form>
+
+                    <span style="min-width:28px; text-align:center; font-weight:600;">@item.Quantity</span>
+
+                    <form asp-action="ChangeQuantity" method="post" style="display:inline;">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="productId" value="@item.ProductId" />
+                        <input type="hidden" name="delta" value="1" />
+                        <button type="submit" class="btn-outline" style="color:#1e293b; padding:4px 10px;">+</button>
+                    </form>
+                </div>
+
+                <div style="display:flex; align-items:center; gap:12px;">
+                    <strong style="font-size:1.15rem; color:#2563eb;">@item.Total.ToString("N0") ₽</strong>
+
+                    <form asp-action="Remove" method="post" style="display:inline;">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="productId" value="@item.ProductId" />
+                        <button type="submit" class="btn-outline" style="color:#dc2626; border-color:#dc2626;">Удалить</button>
+                    </form>
+                </div>
+            </div>
+        }
+
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-top:8px;">
+            <form asp-action="Clear" method="post">
+                @Html.AntiForgeryToken()
+                <button type="submit" class="btn-outline" style="color:#dc2626; border-color:#dc2626;">Очистить корзину</button>
+            </form>
+
+            <div style="font-size:1.35rem; font-weight:700;">
+                Итого: <span style="color:#2563eb;">@(((decimal)(ViewBag.TotalSum ?? 0m)).ToString("N0")) ₽</span>
+            </div>
+        </div>
+    </div>
+}

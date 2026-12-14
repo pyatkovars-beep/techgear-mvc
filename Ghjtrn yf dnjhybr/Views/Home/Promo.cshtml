@@ -1,0 +1,10 @@
+﻿@{
+    ViewData["Title"] = "Акция категории";
+}
+
+<div class="card">
+    <h2>Спецпредложение для раздела: @ViewBag.SelectedCategory</h2>
+    <p>Промокод на скидку: <strong>@ViewBag.DiscountCode</strong></p>
+    <br />
+    <a asp-controller="Home" asp-action="Index" class="btn-primary">Вернуться на главную</a>
+</div>

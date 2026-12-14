@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] — TechGear Store</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a class="brand" asp-controller="Home" asp-action="Index">TechGear</a>
+
+            <nav class="nav-links">
+                <a asp-controller="Home" asp-action="Index">Главная</a>
+                <a asp-controller="Catalog" asp-action="Index">Каталог</a>
+                <a asp-controller="Cart" asp-action="Index">Корзина</a>
+                <a asp-controller="Admin" asp-action="Index" class="admin-link">Админ-панель</a>
+            </nav>
+
+            <div class="auth-links">
+                @if (User.Identity != null && User.Identity.IsAuthenticated)
+                {
+                    <span style="color:#38bdf8;">@User.Identity.Name</span>
+                    <form asp-controller="Account" asp-action="Logout" method="post" style="display:inline;">
+                        @Html.AntiForgeryToken()
+                        <button type="submit" class="btn-outline">Выйти</button>
+                    </form>
+                }
+                else
+                {
+                    <a asp-controller="Account" asp-action="Login" class="btn-outline">Войти</a>
+                    <a asp-controller="Account" asp-action="Register" class="btn-primary">Регистрация</a>
+                }
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        @RenderBody()
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 TechGear Store — Учебный проект ASP.NET Core MVC</p>
+        </div>
+    </footer>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

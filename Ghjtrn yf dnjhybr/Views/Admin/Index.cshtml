@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Панель администратора";
+}
+
+<h2>Панель администратора</h2>
+<p style="color:#64748b; margin-top:6px;">Управление всеми таблицами базы данных</p>
+
+<div class="products-grid" style="margin-top:20px;">
+    <div class="card">
+        <div>
+            <h3>Товары (Products)</h3>
+            <p>Записей в таблице: <strong>@ViewBag.ProductsCount</strong></p>
+        </div>
+        <br />
+        <a asp-action="Products" class="btn-primary">Открыть CRUD товаров</a>
+    </div>
+
+    <div class="card">
+        <div>
+            <h3>Категории (Categories)</h3>
+            <p>Записей в таблице: <strong>@ViewBag.CategoriesCount</strong></p>
+        </div>
+        <br />
+        <a asp-action="Categories" class="btn-primary">Открыть CRUD категорий</a>
+    </div>
+
+    <div class="card">
+        <div>
+            <h3>Пользователи (Users)</h3>
+            <p>Записей в таблице: <strong>@ViewBag.UsersCount</strong></p>
+        </div>
+        <br />
+        <a asp-action="Users" class="btn-primary">Открыть CRUD пользователей</a>
+    </div>
+</div>

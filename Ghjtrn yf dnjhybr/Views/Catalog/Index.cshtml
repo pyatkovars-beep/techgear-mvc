@@ -1,0 +1,82 @@
+﻿@model IEnumerable<Ghjtrn_yf_dnjhybr.Models.Product>
+@{
+    ViewData["Title"] = "Каталог товаров";
+}
+
+<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; flex-wrap:wrap; gap:12px;">
+    <h2>Каталог товаров</h2>
+    @if (User.IsInRole("Admin"))
+    {
+        <a asp-action="Create" class="btn-primary">+ Добавить товар</a>
+    }
+</div>
+
+<form asp-action="Index" method="get" class="card" style="margin-bottom:24px; flex-direction:row; flex-wrap:wrap; align-items:flex-end; gap:14px;">
+    <div style="flex:1; min-width:180px;">
+        <label for="searchString">Поиск (название или бренд)</label>
+        <input type="text" id="searchString" name="searchString" value="@ViewBag.CurrentSearch"
+               placeholder="Например: Logitech или Keychron"
+               style="width:100%; padding:8px; margin-top:4px; border:1px solid #cbd5e1; border-radius:6px;" />
+    </div>
+
+    <div style="min-width:180px;">
+        <label for="categoryId">Категория</label>
+        <select id="categoryId" name="categoryId" asp-items="ViewBag.Categories"
+                style="width:100%; padding:8px; margin-top:4px; border:1px solid #cbd5e1; border-radius:6px;">
+            <option value="">Все категории</option>
+        </select>
+    </div>
+
+    <div style="min-width:200px;">
+        <label for="sortOrder">Сортировка</label>
+        <select id="sortOrder" name="sortOrder"
+                style="width:100%; padding:8px; margin-top:4px; border:1px solid #cbd5e1; border-radius:6px;">
+            <option value="" selected="@(string.IsNullOrEmpty(ViewBag.CurrentSort as string))">По названию (А–Я)</option>
+            <option value="name_desc" selected="@((ViewBag.CurrentSort as string) == "name_desc")">По названию (Я–А)</option>
+            <option value="price_asc" selected="@((ViewBag.CurrentSort as string) == "price_asc")">Цена: по возрастанию</option>
+            <option value="price_desc" selected="@((ViewBag.CurrentSort as string) == "price_desc")">Цена: по убыванию</option>
+        </select>
+    </div>
+
+    <div style="display:flex; gap:8px;">
+        <button type="submit" class="btn-primary">Применить</button>
+        <a asp-action="Index" class="btn-outline" style="color:#1e293b;">Сбросить</a>
+    </div>
+</form>
+
+@if (!Model.Any())
+{
+    <div class="card">
+        <p>По заданным параметрам товары не найдены.</p>
+    </div>
+}
+else
+{
+    <div class="products-grid">
+        @foreach (var item in Model)
+        {
+            <div class="card">
+                <div>
+                    <small style="color:#64748b;">@(item.Category?.Name ?? "Без категории") • @item.Brand</small>
+                    <h3>@item.Name</h3>
+                    <p>В наличии: @item.Stock шт.</p>
+                    <div class="price">@item.Price.ToString("N0") ₽</div>
+                </div>
+                <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                    <form asp-controller="Cart" asp-action="Add" asp-route-id="@item.Id" method="post" style="display:inline;">
+                        @Html.AntiForgeryToken()
+                        <button type="submit" class="btn-primary">В корзину</button>
+                    </form>
+
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn-outline" style="color:#1e293b;">Детали</a>
+
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn-primary">Изменить</a>
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn-outline" style="color:#dc2626; border-color:#dc2626;">Удалить</a>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+}
